@@ -6,7 +6,7 @@ En transición desde pedagogía y cocina a TI, construyendo evidencia de lo que 
 ## Sobre mí
 
 - Me interesa la **seguridad defensiva**, el **hardening de Linux** y la **automatización de evidencia**: que un control no solo exista, sino que se pueda demostrar.
-- Vengo de pedagogía (4 años, biología y ciencias sociales) y de la cocina: explico lo complejo de forma simple y entrego bajo presión.
+- Vengo de pedagogía (4 años, biología y ciencias naturales) y de la cocina: explico lo complejo de forma simple y entrego bajo presión.
 - Pienso **backend-first**: si el backend está bien organizado, la interfaz sigue sola.
 - Documento mi proceso para mostrar **cómo pienso**, no solo lo que construí.
 
