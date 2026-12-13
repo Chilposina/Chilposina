@@ -1,33 +1,36 @@
 # Inger Romero (chilposina) 👋
 
-Cybersecurity student (Google Certificate) · Python & Ansible · Spanish & English (learning)
+**Estudiante de ciberseguridad · Linux · Python · Ansible**
+En transición desde pedagogía y cocina a TI, construyendo evidencia de lo que aprendo.
 
-## About me
+## Sobre mí
 
-- Career switcher: 4 years studying pedagogy (biology & social sciences) taught me to explain complex things simply. The kitchen taught me to deliver under pressure and learn fast.
-- I think **backend-first**: if the backend is well organized, the interface follows naturally.
-- I like solving problems with few resources, and I document my process so people can see **how I think**, not just what I built.
+- Me interesa la **seguridad defensiva**, el **hardening de Linux** y la **automatización de evidencia**: que un control no solo exista, sino que se pueda demostrar.
+- Vengo de pedagogía (4 años, biología y ciencias sociales) y de la cocina: explico lo complejo de forma simple y entrego bajo presión.
+- Pienso **backend-first**: si el backend está bien organizado, la interfaz sigue sola.
+- Documento mi proceso para mostrar **cómo pienso**, no solo lo que construí.
 
-## Projects
+## Proyectos
 
-| Project | What it shows | Status |
+| Proyecto | Qué demuestra | Estado |
 |---|---|---|
-| **companion_v2** | A care-assistant in Python: encrypted memory (AES-256-GCM), anti-hallucination validation ("the LLM proposes, the code decides"), tests per module | Active |
-| **mint-themer** | An Ansible playbook that revives old low-spec PCs (Celeron, 4 GB RAM) as Linux Mint Xfce with two switchable looks (Windows 11 / macOS style), built to run from a Ventoy USB in OEM mode — plus a SQL table of devices that don't get along with Linux | Active |
-| **ley21719** | A compliance diagnostic engine (co-built) that reads server audit findings against Chile's new data-protection law (Ley 21.719): missing controls, failures and evidence gaps | Co-building |
+| [linux-ops-lab](https://github.com/Chilposina/linux-ops-lab) | Troubleshooting Linux por capas (servicio → firewall → DNS) sobre AlmaLinux 9, con tickets y evidencia real | ✅ Público |
+| [companion-v2](https://github.com/Chilposina/companion-v2) | Asistente de cuidado en Python: memoria cifrada (AES-256-GCM), validación anti-invención, tests por módulo | ✅ Público |
+| OpenSCAP / CIS lab | Auditoría de configuración de AlmaLinux 9 con OpenSCAP, perfil CIS Level 1, análisis de fallos con Python | 🚧 En curso |
+| Ley 21.719 | Motor de diagnóstico de cumplimiento: cruza hallazgos de auditoría con la ley chilena de datos personales | 🚧 Co-construcción |
 
-## Currently learning
+## Qué estoy aprendiendo
 
-- Google Cybersecurity Certificate — course 5/8 (assets, threats & vulnerabilities)
-- Wireshark / traffic analysis (pcap)
-- OpenSCAP & Linux hardening
-- VMs + Vagrant + Ansible for isolated labs
+- Google Cybersecurity Certificate — **Curso 6/9** (detección y respuesta a incidentes)
+- Troubleshooting Linux con labs guiados por evidencia
+- OpenSCAP y hardening de AlmaLinux
+- Python y Ansible para automatización de seguridad
 
-## Next
+## Lo que estoy buscando
 
-- Publish **companion_v2** with a readable README
-- Keep **ley21719**'s control coverage growing ahead of the law's effective date
+Mi primer rol en **soporte TI, administración de sistemas junior, SOC L1 o cumplimiento**,
+donde pueda aportar método, documentación y ganas de aprender.
 
-## Contact
+## Contacto
 
 - Email: chilposina.2002@gmail.com
